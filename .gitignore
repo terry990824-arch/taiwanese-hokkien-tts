@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+frontend/data/dict.json
+model.json
+perceptron.json
+boundary.npz
+output/
+*.pth
+*.ckpt
